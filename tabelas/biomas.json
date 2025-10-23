@@ -1,19 +1,35 @@
 {
   "Planície": {
-    "1": "Planície",
-    "2": "Planície",
-    "3": "Planície",
-    "4": "Pantano",
-    "5": "Pantano",
-    "6": "Pantano"
+    "1": "Água",
+    "2": "Montanha",
+    "3": "Floresta",
+    "4": "Planície",
+    "5": "Planície",
+    "6": "Planície"
   },
-  "Pantano": {
-    "1": "Pantano",
-    "2": "Pantano",
-    "3": "Pantano",
-    "4": "Deserto",
-    "5": "Deserto",
-    "6": "Deserto"
+  "Montanha": {
+    "1": "Deserto",
+    "2": "Montanha",
+    "3": "Montanha",
+    "4": "Floresta",
+    "5": "Floresta",
+    "6": "Planície"
+  },
+  "Floresta": {
+    "1": "Água",
+    "2": "Pântano",
+    "3": "Montanha",
+    "4": "Floresta",
+    "5": "Floresta",
+    "6": "Planície"
+  },
+  "Pântano": {
+    "1": "Água",
+    "2": "Água",
+    "3": "Floresta",
+    "4": "Pântano",
+    "5": "Pântano",
+    "6": "Pântano"
   },
   "Deserto": {
     "1": "Deserto",
@@ -23,28 +39,12 @@
     "5": "Montanha",
     "6": "Montanha"
   },
-  "Montanha": {
-    "1": "Montanha",
-    "2": "Montanha",
-    "3": "Montanha",
-    "4": "Floresta",
-    "5": "Floresta",
-    "6": "Floresta"
-  },
-  "Floresta": {
-    "1": "Floresta",
-    "2": "Floresta",
-    "3": "Floresta",
-    "4": "Tundra",
-    "5": "Tundra",
-    "6": "Tundra"
-  },
-  "Tundra": {
-    "1": "Tundra",
-    "2": "Tundra",
-    "3": "Tundra",
-    "4": "Planície",
-    "5": "Planície",
+  "Água": {
+    "1": "Água",
+    "2": "Água",
+    "3": "Água",
+    "4": "Água",
+    "5": "Pântano",
     "6": "Planície"
   }
 }
